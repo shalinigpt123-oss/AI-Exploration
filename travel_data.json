@@ -1,0 +1,20 @@
+{
+  "past_trips": {
+    "London": [
+      "Tower Bridge",
+      "Seven Sisters"
+    ],
+    "Netherlands": [
+      "Amsterdam",
+      "Gouda",
+      "Wageningen"
+    ],
+    "Interlaken": [
+      "Iseltwald"
+    ],
+    "Dubrovnik": [
+      "King's Landing"
+    ]
+  },
+  "last_updated": "2025-08-30T16:48:33.667335"
+}
